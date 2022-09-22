@@ -66,7 +66,7 @@ include_once "addM.php";
                         </div>  
                     </div>
 
-                      <form method='post' action="<?php echo base_url().'index.php/Contact_Controller/loadRecord'?>" align="right">
+                      <form method='post' action="<?php echo base_url().'Contact_Controller/loadRecord'?>" align="right">
                          <input type='text' name='search' value='<?= $search ?>'><input type='submit' name='submit' value='Search'>
                        </form>
 
